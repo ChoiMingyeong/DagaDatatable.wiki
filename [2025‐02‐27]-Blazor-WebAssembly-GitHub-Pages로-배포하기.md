@@ -6,14 +6,13 @@
 3. 배포할 폴더 위치에 .nojekyll 이라는 빈 파일이 필요하였다.
 4. 배포할 폴더를 /root로 지정하니 폴더 구조가 너무 번잡해져서 /docs에 배포하는 것으로 설정을 수정하였다.
 
-
 * 2번의 문제는 솔루션 자체에서 wwwroot 폴더의 index.html에서 <base href="~" />를 사용하는 것으로 변경하여 publish 및 개발 환경 모두에서 사용할 수 있도록 수정하였다.
 * 1, 3, 4의 문제를 해결하기 위해 publish.bat이라는 파일을 만들었다.
-`@echo
+`@echo`
 
-if not exist "docs" (
-	mkdir docs
-)
+`if not exist "docs" (`
+	`mkdir docs`
+`)`
 
 if not exist "docs\.nojekyll" (    
 	type nul > "docs\.nojekyll"
