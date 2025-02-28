@@ -1,2 +1,2 @@
 ###📓개발 일지
-* Blazor WebAssembly GitHub Pages로 배포하기()
+* Blazor WebAssembly GitHub Pages로 배포하기(https://github.com/ChoiMingyeong/DagaDatatable/wiki/%5B2025%E2%80%9002%E2%80%9027%5D-Blazor-WebAssembly-GitHub-Pages%EB%A1%9C-%EB%B0%B0%ED%8F%AC%ED%95%98%EA%B8%B0)
