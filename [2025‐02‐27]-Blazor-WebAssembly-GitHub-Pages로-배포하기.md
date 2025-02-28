@@ -8,6 +8,8 @@
 
 * 2번의 문제는 솔루션 자체에서 wwwroot 폴더의 index.html에서 <base href="~" />를 사용하는 것으로 변경하여 publish 및 개발 환경 모두에서 사용할 수 있도록 수정하였다.
 * 1, 3, 4의 문제를 해결하기 위해 publish.bat이라는 파일을 만들었다.
+
+<p>
 `@echo`
 
 `if not exist "docs" (`
@@ -22,3 +24,4 @@ dotnet publish -c Release -o release
 xcopy release\wwwroot docs /E
 
 pause`
+</p>
